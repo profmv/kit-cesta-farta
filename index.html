@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Desafio prático de Power BI da empresa fictícia Cesta Farta Supermercados.">
+  <meta name="theme-color" content="#8338ec">
+  <title>Cesta Farta | Desafio de Power BI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <div class="reading-bar" id="readingBar"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Cesta Farta — início">
+      <img src="assets/logotipo.png" alt="">
+      <span><strong>CESTA FARTA</strong><small>LABORATÓRIO DE DADOS</small></span>
+    </a>
+    <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav id="mainNav" aria-label="Navegação principal">
+      <a href="#missao">Missão</a><a href="#dados">Dados</a><a href="#modelo">Modelo</a><a href="#entrega">Entrega</a><a href="glossario.html">Glossário</a>
+    </nav>
+    <div class="header-tools"><a class="nav-download" href="downloads/base-v1-iniciante.zip" download>Baixar V1 <span>↓</span></a><button class="theme-button" id="themeButton" type="button" aria-label="Alternar tema">◐</button></div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-photo" role="img" aria-label="Cesta de compras em um caixa de supermercado"></div>
+      <div class="wrap hero-content">
+        <p class="eyebrow on-dark">PROJETO PRÁTICO · DADOS DE VAREJO</p>
+        <h1>Da cesta ao<br><em>insight que vende.</em></h1>
+        <p class="hero-lead">Transforme dois anos de compras em decisões sobre margem, lojas, produtos e experiência de quem compra.</p>
+        <div class="hero-actions"><a class="button primary" href="#missao">Iniciar missão</a><a class="button ghost" href="downloads/base-v1-iniciante.zip" download>Baixar base bruta V1 <span>↓</span></a></div>
+        <dl class="hero-stats" aria-label="Resumo da base"><div><dt>111 mil</dt><dd>linhas brutas</dd></div><div><dt>10</dt><dd>lojas</dd></div><div><dt>24</dt><dd>meses</dd></div><div><dt>1</dt><dd>dashboard final</dd></div></dl>
+      </div>
+      <div class="hero-stamp" aria-hidden="true"><span>VAREJO</span><b>01</b></div>
+    </section>
+
+    <section class="section mission" id="missao">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow">01 · SUA MISSÃO</p><h2>Faça a operação<br>caber numa decisão.</h2></div><p>Você é a pessoa analista convidada a explicar onde a Cesta Farta cresce com qualidade — e onde perde margem, fluxo ou oportunidade.</p></div>
+        <div class="question-grid">
+          <article><span class="number">01</span><h3>Receita saudável?</h3><p>Mostre faturamento, ticket médio, cancelamentos e a evolução mensal sem confundir linha de item com venda.</p></article>
+          <article><span class="number">02</span><h3>Onde está a margem?</h3><p>Compare lojas, categorias e produtos para separar volume alto de resultado rentável.</p></article>
+          <article><span class="number">03</span><h3>Como é a compra?</h3><p>Observe horários, formas de pagamento, caixas e vendas identificadas para sugerir melhorias.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section data-section" id="dados">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow">02 · OS DADOS</p><h2>Comece pelo bruto.<br>Construa o modelo.</h2></div><p>A V1 é a base da atividade. Limpar e separar cada entidade é parte essencial da entrega.</p></div>
+        <div class="version-grid">
+          <article class="version-card recommended"><span>V1 · BASE DA ATIVIDADE</span><h3>Uma tabela para normalizar</h3><p>O tabelão de vendas traz cada item de compra numa linha. Limpe e separe clientes, produtos, caixas, funcionários, vendas e itens.</p><ul><li>111.641 linhas brutas</li><li>Datas, moeda e textos</li><li>60 duplicatas intencionais</li></ul></article>
+          <article class="version-card"><span>V2 · APOIO OPCIONAL</span><h3>Checkpoint normalizado</h3><p>Seis tabelas com problemas de qualidade para comparar somente depois de montar sua proposta.</p><ul><li>PKs e FKs para validar</li><li>Grãos distintos</li><li>Erros de relacionamento</li></ul></article>
+          <article class="version-card professor"><span>V3 · PROFESSOR</span><h3>Base de validação</h3><p>Referência limpa para conferir relações, contagens e indicadores. Não está no site.</p><ul><li>12.000 vendas íntegras</li><li>111.581 itens</li><li>Uso exclusivo docente</li></ul></article>
+        </div>
+        <div class="download-panel">
+          <div><p class="eyebrow">COMECE AQUI</p><h3>Baixe a V1, limpe e normalize.</h3><p>A V2 é um checkpoint opcional. O desafio começa na tabela única, não nas entidades já separadas.</p><p class="synthetic-note">Todos os registros são sintéticos e existem apenas para a atividade.</p></div>
+          <div class="download-links"><a class="download-main hot" href="downloads/base-v1-iniciante.zip" download><b>01</b><strong>Base V1 · Atividade</strong><span>1 tabela bruta · ZIP ↓</span></a><a class="download-main" href="downloads/base-v2-checkpoint.zip" download><b>02</b><strong>Base V2 · Checkpoint</strong><span>6 tabelas · ZIP ↓</span></a><a href="downloads/DICAS_POWERBI.md" download><strong>Guia de apoio</strong><span>Limpeza + modelo + DAX ↓</span></a><a href="assets/tema-cestafarta.json" download><strong>Tema visual</strong><span>Paleta da marca ↓</span></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section model-section" id="modelo">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow">03 · MODELO</p><h2>Uma linha não é<br>uma venda inteira.</h2></div><p>Na V1, o <span class="term">grão</span> é o item de venda. Por isso, valores que pertencem à venda não podem ser somados em todas as linhas do tabelão.</p></div>
+        <div class="model-board">
+          <div class="model-copy"><p class="eyebrow on-dark">MODELO SUGERIDO</p><h3>Normalize antes de medir.</h3><p>Crie consultas por referência. Preserve a tabela de itens para detalhes e uma tabela de vendas para indicadores de compra.</p><p class="model-tip"><strong>Regra prática:</strong> antes de criar uma relação, a chave do lado “1” precisa ser única.</p></div>
+          <div class="model-flow" aria-label="Modelo sugerido: Cliente, Caixa e Funcionário se conectam a Vendas; Vendas se conectam a Itens de Venda; Produtos se conectam a Itens de Venda; Loja é extraída de Caixas.">
+            <div class="flow-row top"><span>Cliente</span><span>Caixa</span><span>Funcionário</span></div>
+            <div class="flow-down">↓ &nbsp; ↓ &nbsp; ↓</div>
+            <div class="flow-core">Vendas <small>1 linha = 1 compra</small></div>
+            <div class="flow-down">↓</div>
+            <div class="flow-core item">Itens de venda <small>1 linha = 1 produto da compra</small></div>
+            <div class="flow-row bottom"><span>Produto</span><span>Loja <small>extraída de Caixa</small></span></div>
+          </div>
+        </div>
+        <div class="steps-grid">
+          <article><span>01</span><h3>Limpe</h3><p>Apare espaços, padronize valores equivalentes e converta data e moeda com localidade.</p></article>
+          <article><span>02</span><h3>Normalize</h3><p>Crie as entidades por referência, selecione colunas e remova duplicatas pelo critério correto.</p></article>
+          <article><span>03</span><h3>Relacione</h3><p>Use chaves limpas e relações de um-para-muitos para o filtro percorrer o modelo.</p></article>
+          <article><span>04</span><h3>Valide</h3><p>Confronte contagens e KPIs com o guia antes de contar a história do negócio.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dashboard-section" id="entrega">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow">04 · O DASHBOARD</p><h2>Quatro páginas.<br>Uma narrativa.</h2></div><p>Seu arquivo final precisa ajudar uma pessoa gestora a perceber o que acontece, por que acontece e o que pode ser feito.</p></div>
+        <div class="dashboard-grid">
+          <article><span class="page-no">01</span><h3>Visão executiva</h3><p>Faturamento, ticket médio, margem, cancelamentos e tendência mensal.</p></article>
+          <article><span class="page-no">02</span><h3>Lojas e operação</h3><p>Ranking, tipo de caixa, hora de venda e oportunidades de fluxo.</p></article>
+          <article><span class="page-no">03</span><h3>Produtos e margem</h3><p>Categorias, top produtos, margem e participação no faturamento.</p></article>
+          <article><span class="page-no">04</span><h3>Clientes e compra</h3><p>Vendas identificadas, recorrência e formas de pagamento.</p></article>
+        </div>
+        <div class="dax-layout">
+          <div><p class="eyebrow">MEDIDAS PARA COMEÇAR</p><h3>Primeiro, medidas que você consegue defender.</h3><p>Não copie sem adaptar nomes e regras ao seu modelo. O código é um ponto de partida, não uma resposta pronta.</p></div>
+          <div class="dax-cards">
+            <article class="dax-card"><div><span>FATURAMENTO</span><button class="copy-button" type="button" aria-label="Copiar medida de faturamento">Copiar</button></div><code>Faturamento =<br>CALCULATE(SUM(Vendas[Valor_Total_Venda]),<br>Vendas[Status_Venda] = "Concluída")</code></article>
+            <article class="dax-card"><div><span>TICKET MÉDIO</span><button class="copy-button" type="button" aria-label="Copiar medida de ticket médio">Copiar</button></div><code>Ticket Médio =<br>DIVIDE([Faturamento],<br>[Qtd Vendas])</code></article>
+            <article class="dax-card"><div><span>MARGEM BRUTA</span><button class="copy-button" type="button" aria-label="Copiar medida de margem bruta">Copiar</button></div><code>Margem Bruta % =<br>DIVIDE([Faturamento] - [Custo Total],<br>[Faturamento])</code></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section checklist-section">
+      <div class="wrap checklist-wrap">
+        <div><p class="eyebrow">05 · CHECKLIST</p><h2>Pronto para<br>entregar?</h2><p>Salve seu progresso neste navegador. A régua não é ter todos os cartões; é ter um modelo confiável e uma análise explicável.</p></div>
+        <div class="checklist-card"><div class="checklist-head"><strong>Seu avanço</strong><span id="checkProgress">0/7</span></div><div id="checklist">
+          <label><input type="checkbox"><span>Identifiquei o grão da V1.</span></label>
+          <label><input type="checkbox"><span>Limpei textos, datas, valores e chaves.</span></label>
+          <label><input type="checkbox"><span>Criei entidades por referência.</span></label>
+          <label><input type="checkbox"><span>Validei relações e removi duplicatas com critério.</span></label>
+          <label><input type="checkbox"><span>Criei calendário e medidas essenciais.</span></label>
+          <label><input type="checkbox"><span>Comparei meus resultados com as checagens do guia.</span></label>
+          <label><input type="checkbox"><span>Escrevi insights e recomendações baseados nos dados.</span></label>
+        </div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-wrap"><a class="brand footer-brand" href="#inicio"><img src="assets/logotipo.png" alt=""><span><strong>CESTA FARTA</strong><small>PROJETO DE DADOS</small></span></a><p>Empresa e dados fictícios para aprendizagem.</p><a href="glossario.html">Abrir glossário →</a></div></footer>
+  <div class="toast" id="toast" role="status">Medida copiada.</div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "Cesta Farta",
+  "dataColors": ["#FFBE0B", "#FB5607", "#FF006E", "#8338EC", "#2D1B69", "#3D3D4A", "#6A6A78", "#FFDE75"],
+  "background": "#FFFDF8",
+  "foreground": "#21163F",
+  "tableAccent": "#8338EC",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{"show": true, "fontColor": {"solid": {"color": "#21163F"}}, "fontFamily": "Inter"}],
+        "labels": [{"color": {"solid": {"color": "#3D3D4A"}}, "fontFamily": "Inter"}]
+      }
+    }
+  }
+}

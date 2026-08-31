@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Glossário do desafio Cesta Farta Supermercados.">
+  <title>Glossário | Cesta Farta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="glossary">
+  <header class="topbar"><a class="brand" href="index.html"><img src="assets/logotipo.png" alt=""><span><strong>CESTA FARTA</strong><small>LABORATÓRIO DE DADOS</small></span></a><button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button><nav id="mainNav" aria-label="Navegação principal"><a href="index.html#missao">Missão</a><a href="index.html#dados">Dados</a><a href="index.html#modelo">Modelo</a><a href="index.html#entrega">Entrega</a><a class="active" href="glossario.html">Glossário</a></nav><div class="header-tools"><a class="nav-download" href="downloads/base-v1-iniciante.zip" download>Baixar V1 <span>↓</span></a><button class="theme-button" id="themeButton" type="button" aria-label="Alternar tema">◐</button></div></header>
+  <main class="glossary-page"><section class="glossary-hero"><div class="wrap"><p class="eyebrow on-dark">GLOSSÁRIO CONTEXTUAL</p><h1>Termos para usar<br><em>com segurança.</em></h1><p>Os links no portal levam até aqui. Ao passar o mouse ou focar um termo, você também vê um resumo ligado à atividade.</p><label class="search-field" for="glossarySearch"><span>⌕</span><input id="glossarySearch" type="search" placeholder="Buscar termo ou sigla"></label></div></section>
+    <section class="section glossary-list"><div class="wrap"><p class="glossary-intro">Escolha o conceito e volte ao modelo com mais clareza.</p><div class="glossary-group"><p class="eyebrow">MODELAGEM</p><div class="glossary-cards">
+      <article class="glossary-card" id="grao"><h2>Grão</h2><p>É o que uma linha representa. Na V1, cada linha é um <strong>item de venda</strong>, não uma venda completa.</p></article>
+      <article class="glossary-card" id="normalizacao"><h2>Normalização</h2><p>Separar dados repetidos em entidades próprias para reduzir duplicação e tornar relações e cálculos confiáveis.</p></article>
+      <article class="glossary-card" id="dimensao"><h2>Dimensão</h2><p>Tabela descritiva usada para filtrar a análise, como Cliente, Produto, Loja ou Caixa.</p></article>
+      <article class="glossary-card" id="fato"><h2>Tabela fato</h2><p>Tabela de eventos e valores mensuráveis. Vendas e Itens de Venda concentram os acontecimentos do caso.</p></article>
+      <article class="glossary-card" id="pk"><h2>PK — chave primária</h2><p><strong>PK</strong> significa <em>Primary Key</em>: campo que identifica cada registro sem repetição, como `Venda_ID`.</p></article>
+      <article class="glossary-card" id="fk"><h2>FK — chave estrangeira</h2><p><strong>FK</strong> significa <em>Foreign Key</em>: campo que aponta para a PK de outra tabela e cria a ligação entre elas.</p></article>
+      <article class="glossary-card" id="relacao-1-n"><h2>Relação 1:N</h2><p>Relação de um para muitos: uma venda possui vários itens, mas cada item pertence a uma venda.</p></article>
+    </div></div><div class="glossary-group"><p class="eyebrow">ANÁLISE</p><div class="glossary-cards">
+      <article class="glossary-card" id="dax"><h2>DAX</h2><p><strong>DAX</strong> significa <em>Data Analysis Expressions</em>. É a linguagem usada para criar medidas que respondem aos filtros do relatório.</p></article>
+      <article class="glossary-card" id="kpi"><h2>KPI</h2><p><strong>KPI</strong> significa <em>Key Performance Indicator</em>: indicador-chave que acompanha desempenho, como faturamento ou margem.</p></article>
+      <article class="glossary-card" id="ticket-medio"><h2>Ticket médio</h2><p>Valor médio por compra: faturamento dividido pela quantidade de vendas concluídas.</p></article>
+      <article class="glossary-card" id="margem-bruta"><h2>Margem bruta</h2><p>Parte do valor de venda que sobra após descontar o custo dos produtos, antes das demais despesas.</p></article>
+      <article class="glossary-card" id="cancelamento"><h2>Cancelamento</h2><p>Venda registrada e depois cancelada. Seus itens permanecem na base, portanto a medida precisa excluí-la do faturamento.</p></article>
+      <article class="glossary-card" id="nulo"><h2>Nulo</h2><p>Ausência de valor. Pode ser regra de negócio: uma venda sem CPF ou um caixa de autoatendimento sem funcionário.</p></article>
+    </div></div><div class="glossary-group"><p class="eyebrow">LIMPEZA</p><div class="glossary-cards">
+      <article class="glossary-card" id="etl"><h2>ETL</h2><p><strong>ETL</strong> significa <em>Extract, Transform, Load</em>: extrair, transformar e carregar dados para análise.</p></article>
+      <article class="glossary-card" id="duplicata"><h2>Duplicata</h2><p>Registro repetido. Só pode ser removido depois de decidir quais colunas definem a unicidade do evento.</p></article>
+      <article class="glossary-card" id="chave"><h2>Chave</h2><p>Campo usado para identificar ou relacionar registros. Espaços extras em uma chave já são suficientes para quebrar um relacionamento.</p></article>
+      <article class="glossary-card" id="text-trim"><h2>Text.Trim</h2><p>Função que remove espaços no início e no fim do texto. Use-a nas chaves antes de relacionar tabelas.</p></article>
+      <article class="glossary-card" id="localidade"><h2>Localidade</h2><p>Configuração que ajuda a interpretar datas e números. Neste caso, moeda e vírgula decimal pedem atenção ao padrão brasileiro.</p></article>
+    </div></div><p id="glossaryEmpty" class="empty-state" hidden>Nenhum termo encontrado.</p></div></section>
+  </main>
+  <footer><div class="wrap footer-wrap"><a class="brand footer-brand" href="index.html"><img src="assets/logotipo.png" alt=""><span><strong>CESTA FARTA</strong><small>PROJETO DE DADOS</small></span></a><p>Empresa e dados fictícios para aprendizagem.</p><a href="index.html">Voltar ao desafio →</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
